@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingDef ParentName="ResourceBase">
+		<defName>SWO_GlowVial</defName>
+		<label>glow vial</label>
+		<description>A transluscent luminous liquid produced from starblooms. Can be used at the chemistry table.</description>
+		<graphicData>
+			<texPath>Things/Item/Manufactured/SWO_GlowVial/SWO_GlowVial</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<soundInteract>ChunkRock_Drop</soundInteract>
+		<soundDrop>ChunkRock_Drop</soundDrop>
+		<statBases>
+			<MaxHitPoints>75</MaxHitPoints>
+			<MarketValue>35</MarketValue>
+			<Mass>0.1</Mass>
+			<Flammability>1</Flammability>
+		</statBases>
+		<stackLimit>10</stackLimit>
+		<useHitPoints>true</useHitPoints>
+		<healthAffectsPrice>true</healthAffectsPrice>
+		<thingCategories>
+			<li>Manufactured</li>
+		</thingCategories>
+		<allowedArchonexusCount>100</allowedArchonexusCount>
+	</ThingDef>
+
+	<ThingDef ParentName="ResourceBase">
+		<defName>SWO_SoulVial</defName>
+		<label>soul vial</label>
+		<description>A liquid produced from soul fungus. Can be used at the chemistry table.</description>
+		<graphicData>
+			<texPath>Things/Item/Manufactured/SWO_SoulVial/SWO_SoulVial</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<soundInteract>ChunkRock_Drop</soundInteract>
+		<soundDrop>ChunkRock_Drop</soundDrop>
+		<statBases>
+			<MaxHitPoints>75</MaxHitPoints>
+			<MarketValue>45</MarketValue>
+			<Mass>0.1</Mass>
+			<Flammability>1</Flammability>
+		</statBases>
+		<stackLimit>10</stackLimit>
+		<useHitPoints>true</useHitPoints>
+		<healthAffectsPrice>true</healthAffectsPrice>
+		<thingCategories>
+			<li>Manufactured</li>
+		</thingCategories>
+		<allowedArchonexusCount>100</allowedArchonexusCount>
+	</ThingDef>
+
+	<ThingDef ParentName="ResourceBase">
+		<defName>SWO_DistilledAlcohol</defName>
+		<label>distilled alcohol</label>
+		<description>A concentrated bottle of alcohol, for use in sterilization or high-proof drinks.</description>
+		<graphicData>
+			<texPath>Things/Item/Manufactured/SWO_SoulVial/SWO_SoulVial</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<soundInteract>ChunkRock_Drop</soundInteract>
+		<soundDrop>ChunkRock_Drop</soundDrop>
+		<statBases>
+			<MaxHitPoints>75</MaxHitPoints>
+			<MarketValue>45</MarketValue>
+			<Mass>0.1</Mass>
+			<Flammability>1</Flammability>
+		</statBases>
+		<stackLimit>10</stackLimit>
+		<useHitPoints>true</useHitPoints>
+		<healthAffectsPrice>true</healthAffectsPrice>
+		<thingCategories>
+			<li>Manufactured</li>
+		</thingCategories>
+		<allowedArchonexusCount>100</allowedArchonexusCount>
+	</ThingDef>
+
+	<ThingDef ParentName="MedicineBase">
+		<defName>SWO_SteamMedicine</defName>
+		<label>steamworld medicine</label>
+		<description>A collection of chemicals and tools for basic surgery. Better than herbal medicine.</description>
+		<possessionCount>4</possessionCount>
+		<graphicData>
+			<texPath>Things/Item/Resource/Medicine/SteamtechMedicine</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>0.85</drawSize>
+		</graphicData>
+		<techLevel>Medieval</techLevel>
+		<statBases>
+			<MarketValue>14</MarketValue>
+			<Mass>0.50</Mass>
+			<Flammability>0.8</Flammability>
+			<MedicalPotency>0.80</MedicalPotency>
+			<MedicalQualityMax>0.85</MedicalQualityMax>
+			<DeteriorationRate>2</DeteriorationRate>
+			<WorkToMake>1000</WorkToMake>
+		</statBases>
+		<costList>
+			<MedicineHerbal>1</MedicineHerbal>
+			<SWO_DistilledAlcohol>1</SWO_DistilledAlcohol>
+			<Cloth>3</Cloth>
+		</costList>
+		<recipeMaker>
+		<workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+		<workSkill>Intellectual</workSkill>
+		<recipeUsers>
+			<li>ChemistryTable</li>
+			<li>DrugLab</li>
+		</recipeUsers>
+		<researchPrerequisite>SanitaryChemicals</researchPrerequisite>
+		<skillRequirements>
+			<Crafting>4</Crafting>
+			<Intellectual>4</Intellectual>
+		</skillRequirements>
+		<bulkRecipeCount>4</bulkRecipeCount>
+		<displayPriority>2000</displayPriority>
+		</recipeMaker>
+		<allowedArchonexusCount>10</allowedArchonexusCount>
+	</ThingDef>
+	
+</Defs>

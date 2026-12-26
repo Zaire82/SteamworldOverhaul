@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingDef ParentName="BuildingBase">
+		<defName>SWO_Radiator</defName>
+		<label>steam radiator</label>
+		<description>A steam-powered heater to warm up rooms. It continues heating until it reaches a specific temperature.</description>
+		<thingClass>Building_Heater</thingClass>
+		<graphicData>
+			<texPath>Things/Building/SteamRadiator</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(1.5,1.5)</drawSize>
+			<drawOffset>(0,0.1,0)</drawOffset>
+		</graphicData>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<pathCost>30</pathCost>
+		<blockWind>true</blockWind>
+		<fillPercent>0.4</fillPercent>
+		<thingCategories>
+			<li>BuildingsTemperature</li>
+		</thingCategories>
+		<statBases>
+			<WorkToBuild>800</WorkToBuild>
+			<MaxHitPoints>100</MaxHitPoints>
+			<Mass>6</Mass>
+			<Flammability>0.5</Flammability>
+		</statBases>
+		<tickerType>Normal</tickerType>
+		<building>
+			<destroySound>BuildingDestroyed_Metal_Small</destroySound>
+		</building>
+		<costList>
+			<Steel>50</Steel>
+			<SWO_Brass>10</SWO_Brass>
+		</costList>
+		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+		<placeWorkers>
+			<li>PlaceWorker_Heater</li>
+		</placeWorkers>
+		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+		<comps>
+			<li Class="PipeSystem.CompProperties_ResourceTrader">
+				<compClass>PipeSystem.CompResourceTrader</compClass>
+				<pipeNet>SWO_SteamNet</pipeNet>
+				<!-- 60,000 ticks per day, 0.0833 per 100 ticks, 50 per day-->
+				<consumptionPerTick>0.08333333333333333333333333333333</consumptionPerTick>
+			</li>
+			<li Class="CompProperties_HeatPusher">
+				<compClass>PipeSystem.CompHeatPusherNeedResource</compClass>
+				<heatPerSecond>10</heatPerSecond>
+				<heatPushMaxTemperature>21</heatPushMaxTemperature>
+			</li>
+			<li Class="CompProperties_Flickable"/>
+			<li Class="CompProperties_Breakdownable"/>
+		</comps>
+		<designationCategory>SWO_SteamCategory</designationCategory>
+		<researchPrerequisites>
+			<li>SteamTemperature</li>
+		</researchPrerequisites>
+		<constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+	</ThingDef>
+
+	<ThingDef ParentName="BuildingBase">
+		<defName>SWO_Cooler</defName>
+		<label>steam cooler</label>
+		<description>A steam-powered cooler for cooling rooms. It can be used to make walk-in freezers.</description>
+		<thingClass>Building_Cooler</thingClass>
+		<graphicData>
+			<texPath>Things/Building/SteamRadiator</texPath>
+			<graphicClass>Graphic_Multi</graphicClass>
+			<drawSize>(1.5,1.5)</drawSize>
+		</graphicData>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<altitudeLayer>Building</altitudeLayer>
+		<passability>PassThroughOnly</passability>
+		<pathCost>30</pathCost>
+		<blockWind>true</blockWind>
+		<fillPercent>0.4</fillPercent>
+		<thingCategories>
+			<li>BuildingsTemperature</li>
+		</thingCategories>
+		<statBases>
+			<WorkToBuild>1000</WorkToBuild>
+			<MaxHitPoints>100</MaxHitPoints>
+			<Mass>10</Mass>
+			<Flammability>0.5</Flammability>
+		</statBases>
+		<tickerType>Normal</tickerType>
+		<building>
+			<destroySound>BuildingDestroyed_Metal_Small</destroySound>
+		</building>
+		<costList>
+			<Steel>60</Steel>
+			<SWO_Brass>20</SWO_Brass>
+		</costList>
+		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+		<placeWorkers>
+			<li>PlaceWorker_Heater</li>
+		</placeWorkers>
+		<drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+		<comps>
+			<li Class="PipeSystem.CompProperties_ResourceTrader">
+				<compClass>PipeSystem.CompResourceTrader</compClass>
+				<pipeNet>SWO_SteamNet</pipeNet>
+				<!-- 60,000 ticks per day, 0.125 per 100 ticks, 75 per day-->
+				<consumptionPerTick>0.125</consumptionPerTick>
+			</li>
+			<li Class="CompProperties_HeatPusher">
+				<compClass>PipeSystem.CompHeatPusherNeedResource</compClass>
+				<heatPerSecond>-10</heatPerSecond>
+				<heatPushMinTemperature>12</heatPushMinTemperature>
+			</li>
+			<li Class="CompProperties_Flickable"/>
+			<li Class="CompProperties_Breakdownable"/>
+		</comps>
+		<designationCategory>SWO_SteamCategory</designationCategory>
+		<researchPrerequisites>
+			<li>SteamTemperature</li>
+		</researchPrerequisites>
+		<constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+	</ThingDef>
+	
+</Defs>
