@@ -122,7 +122,7 @@
     <costList>
       <SWO_Gear>10</SWO_Gear>
       <SWO_Spring>5</SWO_Spring>
-      <SWO_Brass>20</SWO_Brass>
+      <SWO_Bronze>35</SWO_Bronze>
     </costList>
     <statBases>
       <Mass>5</Mass>
@@ -248,7 +248,7 @@
     <costList>
       <SWO_Gear>5</SWO_Gear>
       <SWO_Spring>1</SWO_Spring>
-      <SWO_Brass>10</SWO_Brass>
+      <SWO_Bronze>10</SWO_Bronze>
     </costList>
     <statBases>
       <Mass>5</Mass>
@@ -387,7 +387,7 @@
     <descriptionHyperlinks><RecipeDef>Install_SWO_BrassBloodOxygenator</RecipeDef></descriptionHyperlinks>
     <costList>
       <SWO_Spring>2</SWO_Spring>
-	  <SWO_Gear>2</SWO_Gear>
+	    <SWO_Gear>2</SWO_Gear>
       <SWO_Brass>20</SWO_Brass>
       <SWO_TreatedLeather>30</SWO_TreatedLeather>
     </costList>

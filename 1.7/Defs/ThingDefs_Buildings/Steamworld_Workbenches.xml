@@ -210,6 +210,7 @@
             <li>ButcherCorpseMechanoid</li> <!-- add all recipes once added -->
             <li>Make_Gear</li>
             <li>Make_Spring</li>
+            <li>Make_PneumaticCylinder</li>
         </recipes>
         <inspectorTabs>
             <li>ITab_Bills</li>

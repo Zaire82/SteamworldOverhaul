@@ -8,7 +8,7 @@
         <baseCost>800</baseCost>
         <techLevel>Medieval</techLevel>
         <tab>SteamworldTab</tab>
-        <researchViewX>1.00</researchViewX>
+        <researchViewX>0.00</researchViewX>
         <researchViewY>2.00</researchViewY>
         <generalRules>
         <rulesStrings>
@@ -33,7 +33,7 @@
             <li>AirlessHeating</li>
         </prerequisites>
         <tab>SteamworldTab</tab>
-        <researchViewX>2.00</researchViewX>
+        <researchViewX>1.00</researchViewX>
         <researchViewY>2.0</researchViewY>
         <generalRules>
         <rulesStrings>
@@ -58,8 +58,8 @@
             <li>BlastFurnace</li>
         </prerequisites>
         <tab>SteamworldTab</tab>
-        <researchViewX>3.00</researchViewX>
-        <researchViewY>1.50</researchViewY>
+        <researchViewX>2.00</researchViewX>
+        <researchViewY>2.00</researchViewY>
         <generalRules>
         <rulesStrings>
             <li>subject->steam generation</li>
@@ -83,8 +83,8 @@
             <li>BlastFurnace</li>
         </prerequisites>
         <tab>SteamworldTab</tab>
-        <researchViewX>3.00</researchViewX>
-        <researchViewY>2.00</researchViewY>
+        <researchViewX>2.00</researchViewX>
+        <researchViewY>1.25</researchViewY>
         <generalRules>
         <rulesStrings>
             <li>subject->steam network</li>
@@ -108,8 +108,8 @@
             <li>SteamGeneration</li>
         </prerequisites>
         <tab>SteamworldTab</tab>
-        <researchViewX>4.00</researchViewX>
-        <researchViewY>1.50</researchViewY>
+        <researchViewX>3.00</researchViewX>
+        <researchViewY>2.0</researchViewY>
         <generalRules>
         <rulesStrings>
             <li>subject->early machining</li>
@@ -133,8 +133,8 @@
             <li>EarlyMachining</li>
         </prerequisites>
         <tab>SteamworldTab</tab>
-        <researchViewX>5.00</researchViewX>
-        <researchViewY>2.00</researchViewY>
+        <researchViewX>4.00</researchViewX>
+        <researchViewY>1.25</researchViewY>
         <generalRules>
         <rulesStrings>
             <li>subject->clockwork limbs</li>
@@ -159,8 +159,8 @@
             <li>LeatherTreating</li>
         </prerequisites>
         <tab>SteamworldTab</tab>
-        <researchViewX>5.00</researchViewX>
-        <researchViewY>2.50</researchViewY>
+        <researchViewX>4.00</researchViewX>
+        <researchViewY>0.5</researchViewY>
         <generalRules>
         <rulesStrings>
             <li>subject->clockwork organs</li>
@@ -184,8 +184,8 @@
             <li>ComplexClothing</li>
         </prerequisites>
         <tab>SteamworldTab</tab>
-        <researchViewX>4.00</researchViewX>
-        <researchViewY>2.5</researchViewY>
+        <researchViewX>3.00</researchViewX>
+        <researchViewY>0.5</researchViewY>
         <generalRules>
         <rulesStrings>
             <li>subject->leather treating</li>
@@ -207,7 +207,7 @@
 		<techLevel>Medieval</techLevel>
 		<tab>SteamworldTab</tab>
 		<researchViewX>1.00</researchViewX>
-		<researchViewY>3.5</researchViewY>
+		<researchViewY>4.00</researchViewY>
 		<generalRules>
 			<rulesStrings>
 				<li>subject->basic chemistry</li>
@@ -231,8 +231,8 @@
 			<li>BasicChemistry</li>
 		</prerequisites>
 		<tab>SteamworldTab</tab>
-		<researchViewX>3.00</researchViewX>
-		<researchViewY>3.5</researchViewY>
+		<researchViewX>2.00</researchViewX>
+		<researchViewY>4</researchViewY>
 		<generalRules>
 			<rulesStrings>
 				<li>subject->aeratus tonic</li>
@@ -256,8 +256,8 @@
 			<li>BasicChemistry</li>
 		</prerequisites>
 		<tab>SteamworldTab</tab>
-		<researchViewX>3.00</researchViewX>
-		<researchViewY>4.00</researchViewY>
+		<researchViewX>2.00</researchViewX>
+		<researchViewY>4.75</researchViewY>
 		<generalRules>
 			<rulesStrings>
 				<li>subject->sanitary chemicals</li>
@@ -281,8 +281,8 @@
 			<li>SteamNetwork</li>
 		</prerequisites>
 		<tab>SteamworldTab</tab>
-		<researchViewX>4.00</researchViewX>
-		<researchViewY>2.0</researchViewY>
+		<researchViewX>3.00</researchViewX>
+		<researchViewY>1.25</researchViewY>
 		<generalRules>
 			<rulesStrings>
 				<li>subject->steam temperature</li>
@@ -292,6 +292,81 @@
 				<li>subject_story->found applications of steam that suck heat out of an object</li>
 
 				<li>subject_gerund->steam temperature manipulation</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+    <ResearchProjectDef>
+		<defName>ClockworkWeapons</defName>
+		<label>clockwork weapons</label>
+		<description>Steam-powered melee and ranged weapons.</description>
+		<baseCost>1000</baseCost>
+		<techLevel>Medieval</techLevel>
+        <prerequisites>
+			<li>EarlyMachining</li>
+		</prerequisites>
+		<tab>SteamworldTab</tab>
+		<researchViewX>4.00</researchViewX>
+		<researchViewY>2.75</researchViewY>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->clockwork weapons</li>
+
+				<li>subject_story->used gears to make a pulley</li>
+				<li>subject_story->figured out how to hide blades</li>
+				<li>subject_story->realised a bow can be improved with mechanisms</li>
+
+				<li>subject_gerund->clockwork weapons production</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+    <ResearchProjectDef>
+		<defName>Pneumatics</defName>
+		<label>pneumatics</label>
+		<description>Harness steam to control a piston and produce mechanical power.</description>
+		<baseCost>1200</baseCost>
+		<techLevel>Medieval</techLevel>
+        <prerequisites>
+			<li>EarlyMachining</li>
+		</prerequisites>
+		<tab>SteamworldTab</tab>
+		<researchViewX>5.00</researchViewX>
+		<researchViewY>2.00</researchViewY>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->pneumatics</li>
+
+				<li>subject_story->examined how pressurized steam exerts force</li>
+				<li>subject_story->used steam to extend a piston</li>
+				<li>subject_story->applied steam to produce mechanical power</li>
+
+				<li>subject_gerund->pneumatic components production</li>
+			</rulesStrings>
+		</generalRules>
+	</ResearchProjectDef>
+
+    <ResearchProjectDef>
+		<defName>PneumaticWeapons</defName>
+		<label>pneumatic weapons</label>
+		<description>Steam-powered melee and ranged weapons.</description>
+		<baseCost>1000</baseCost>
+		<techLevel>Medieval</techLevel>
+        <prerequisites>
+			<li>Pneumatics</li>
+		</prerequisites>
+		<tab>SteamworldTab</tab>
+		<researchViewX>6.00</researchViewX>
+		<researchViewY>2.00</researchViewY>
+		<generalRules>
+			<rulesStrings>
+				<li>subject->pneumatic weapons</li>
+
+				<li>subject_story->overfilled a container with steam and watched the cap blast off when it was opened</li>
+				<li>subject_story->found a way to miniaturize a steam engine</li>
+				<li>subject_story->wondered about ways to cut things faster</li>
+
+				<li>subject_gerund->pneumatic weapons production</li>
 			</rulesStrings>
 		</generalRules>
 	</ResearchProjectDef>

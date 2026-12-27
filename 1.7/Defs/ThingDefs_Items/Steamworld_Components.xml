@@ -17,7 +17,7 @@
             <MaxHitPoints>50</MaxHitPoints>
             <MarketValue>16</MarketValue>
             <Mass>0.6</Mass>
-            <Flammability>0.6</Flammability>
+            <Flammability>0</Flammability>
             <DeteriorationRate>1.0</DeteriorationRate>
         </statBases>
         <intricate>true</intricate>
@@ -42,9 +42,36 @@
         <stackLimit>50</stackLimit>
         <statBases>
             <MaxHitPoints>50</MaxHitPoints>
-            <MarketValue>16</MarketValue>
+            <MarketValue>22</MarketValue>
             <Mass>0.6</Mass>
-            <Flammability>0.6</Flammability>
+            <Flammability>0</Flammability>
+            <DeteriorationRate>1.0</DeteriorationRate>
+        </statBases>
+        <intricate>true</intricate>
+        <healthAffectsPrice>false</healthAffectsPrice>
+        <thingCategories>
+            <li>Manufactured</li>
+        </thingCategories>
+        <allowedArchonexusCount>80</allowedArchonexusCount>
+    </ThingDef>
+
+    <ThingDef ParentName="ResourceBase">
+        <defName>SWO_PneumaticCylinder</defName>
+        <label>pneumatic cylinder</label>
+        <description>A cylinder that can be filled with gass to extend a piston.</description>
+        <graphicData>
+            <texPath>Things/Item/Components/SWO_PneumaticCylinder</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <soundInteract>Metal_Drop</soundInteract>
+        <soundDrop>Standard_Drop</soundDrop>
+        <stackLimit>50</stackLimit>
+        <statBases>
+            <MaxHitPoints>50</MaxHitPoints>
+            <MarketValue>26</MarketValue>
+            <Mass>1</Mass>
+            <Flammability>0.3</Flammability>
             <DeteriorationRate>1.0</DeteriorationRate>
         </statBases>
         <intricate>true</intricate>

@@ -56,8 +56,8 @@
 		<label>distilled alcohol</label>
 		<description>A concentrated bottle of alcohol, for use in sterilization or high-proof drinks.</description>
 		<graphicData>
-			<texPath>Things/Item/Manufactured/SWO_SoulVial/SWO_SoulVial</texPath>
-			<graphicClass>Graphic_Single</graphicClass>
+			<texPath>Things/Item/Manufactured/SWO_DistilledAlcohol</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
 		</graphicData>
 		<soundInteract>ChunkRock_Drop</soundInteract>
 		<soundDrop>ChunkRock_Drop</soundDrop>
