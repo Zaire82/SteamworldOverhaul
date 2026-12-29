@@ -113,7 +113,7 @@
       <li>
         <verbClass>Verb_Shoot</verbClass>
         <hasStandardCommand>true</hasStandardCommand>
-        <defaultProjectile>Arrow_Short</defaultProjectile>
+        <defaultProjectile>Arrow_Clockwork</defaultProjectile>
         <warmupTime>1.35</warmupTime>
         <range>26.9</range>
         <soundCast>Bow_Recurve</soundCast>
@@ -144,6 +144,96 @@
       <damageAmountBase>18</damageAmountBase>
       <stoppingPower>1</stoppingPower>
       <speed>65</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseHumanMakeableGun">
+    <defName>SWO_Gun_PepperboxPistol</defName>
+    <label>pepperbox pistol</label>
+    <description>An experimental pistol design that combines 6 pistols into one and rotates the barrels to fire in sequence. This reduces the time between shots, but also increases reload speed.</description>
+    <graphicData>
+      <texPath>Things/Weapon/PepperboxPistol</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <uiIconScale>1.35</uiIconScale>
+    <soundInteract>Interact_Revolver</soundInteract>
+    <recipeMaker>
+      <recipeUsers>
+        <li>SteamMachiningTable</li>
+      </recipeUsers>
+      <researchPrerequisite>ClockworkWeapons</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>4</Crafting>
+      </skillRequirements>
+      <displayPriority>405</displayPriority>
+    </recipeMaker>
+    <weaponTags>
+      <li>SimpleGun</li>
+      <li>Autopistol</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>RangedLight</li>
+    </weaponClasses>
+    <statBases>
+      <WorkToMake>5000</WorkToMake>
+      <Mass>1.8</Mass>
+      <AccuracyTouch>0.95</AccuracyTouch>
+      <AccuracyShort>0.80</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.25</AccuracyLong>
+      <RangedWeapon_Cooldown>3.6</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <SWO_Brass>20</SWO_Brass>
+      <SWO_Bronze>10</SWO_Bronze>
+      <SWO_Gear>2</SWO_Gear>
+    </costList>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_PepperboxPistol</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>21.9</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>25</ticksBetweenBurstShots>
+        <soundCast>Shot_Revolver</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>grip</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_PepperboxPistol</defName>
+    <label>pepperbox pistol bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <stoppingPower>1</stoppingPower>
+      <speed>55</speed>
     </projectile>
   </ThingDef>
 
