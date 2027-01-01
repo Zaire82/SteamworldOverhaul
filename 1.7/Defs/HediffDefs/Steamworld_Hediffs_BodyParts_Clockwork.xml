@@ -251,7 +251,7 @@
       <SWO_Bronze>10</SWO_Bronze>
     </costList>
     <statBases>
-      <Mass>5</Mass>
+      <Mass>2</Mass>
     </statBases>
     <techHediffsTags>
       <li>Simple</li>
@@ -314,7 +314,7 @@
       <SWO_Bronze>10</SWO_Bronze>
     </costList>
     <statBases>
-      <Mass>5</Mass>
+      <Mass>2</Mass>
     </statBases>
     <techHediffsTags>
       <li>Simple</li>
@@ -357,7 +357,7 @@
     <defName>SWO_BrassBloodOxygenator</defName>
     <label>brass blood oxygenator</label>
     <labelNoun>a brass blood oxygenator</labelNoun>
-    <description>A mechanical surrogate for a lung. Pulls air through a vent on the chest and filters out nitrogen with a molecular sieve before binding the remaining oxygen to blood.\n\nIt uses carcinogenic minerals that may affect remaining organic lungs.</description>
+    <description>A mechanical surrogate for a lung. Pulls air through a vent on the chest and filters out nitrogen with a molecular sieve before binding the remaining oxygen to blood. \nIt causes the body's immune system to react negatively, eventually becoming fatal if left untreated. \n\nIt uses carcinogenic minerals that may affect remaining organic lungs.</description>
     <descriptionHyperlinks><ThingDef>SWO_BrassBloodOxygenator</ThingDef></descriptionHyperlinks>
     <spawnThingOnRemoved>SWO_BrassBloodOxygenator</spawnThingOnRemoved>
     <addedPartProps>
@@ -383,7 +383,7 @@
   <ThingDef ParentName="BodyPartClockworkOrganMakeableBase">
     <defName>SWO_BrassBloodOxygenator</defName>
     <label>brass blood oxygenator</label>
-    <description>An installed brass blood oxygenator. Pulls air through a vent on the chest and filters out nitrogen with a molecular sieve before binding the remaining oxygen to blood.\n\nIt uses carcinogenic minerals that may affect remaining organic lungs.</description>
+    <description>An installed brass blood oxygenator. Pulls air through a vent on the chest and filters out nitrogen with a molecular sieve before binding the remaining oxygen to blood. \nIt causes the body's immune system to react negatively, eventually becoming fatal if left untreated. \n\nIt uses carcinogenic minerals that may affect remaining organic lungs.</description>
     <descriptionHyperlinks><RecipeDef>Install_SWO_BrassBloodOxygenator</RecipeDef></descriptionHyperlinks>
     <costList>
       <SWO_Spring>2</SWO_Spring>
@@ -435,7 +435,7 @@
     <defName>SWO_ClockworkHeartPacer</defName>
     <label>clockwork heart pacer</label>
     <labelNoun>a clockwork heart pacer</labelNoun>
-    <description>An installed clockwork heart pacer. Through crude mechanisms and pumps, it replicates the functions of a natural heart. \nThis is temporary measure for preserving life, replacing with a donor heart is recommended.</description>
+    <description>An installed clockwork heart pacer. Through crude mechanisms and pumps, it replicates the functions of a natural heart. \nIt causes the body's immune system to react negatively, eventually becoming fatal if left untreated. \n\nThis is temporary measure for preserving life, replacing with a donor heart is recommended.</description>
     <descriptionHyperlinks><ThingDef>SWO_ClockworkHeartPacer</ThingDef></descriptionHyperlinks>
     <spawnThingOnRemoved>SWO_ClockworkHeartPacer</spawnThingOnRemoved>
     <addedPartProps>
@@ -446,7 +446,7 @@
   <ThingDef ParentName="BodyPartClockworkOrganMakeableBase">
     <defName>SWO_ClockworkHeartPacer</defName>
     <label>clockwork heart pacer</label>
-    <description>An installed clockwork heart pacer. Through crude mechanisms and pumps, it replicates the functions of a natural heart. \nThis is temporary measure for preserving life, replacing with a donor heart is recommended.</description>
+    <description>An installed clockwork heart pacer. Through crude mechanisms and pumps, it replicates the functions of a natural heart. \nIt causes the body's immune system to react negatively, eventually becoming fatal if left untreated.  \n\nThis is temporary measure for preserving life, replacing with a donor heart is recommended.</description>
     <descriptionHyperlinks><RecipeDef>Install_SWO_ClockworkHeartPacer</RecipeDef></descriptionHyperlinks>
     <costList>
       <SWO_Gear>5</SWO_Gear>

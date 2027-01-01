@@ -357,7 +357,7 @@
 		</prerequisites>
 		<tab>SteamworldTab</tab>
 		<researchViewX>6.00</researchViewX>
-		<researchViewY>2.00</researchViewY>
+		<researchViewY>2.75</researchViewY>
 		<generalRules>
 			<rulesStrings>
 				<li>subject->pneumatic weapons</li>
@@ -370,5 +370,57 @@
 			</rulesStrings>
 		</generalRules>
 	</ResearchProjectDef>
+
+    <ResearchProjectDef>
+        <defName>PneumaticExReplacements</defName>
+        <label>pneumatic external replacements</label>
+        <description>Make replacement external parts using pneumatics.</description>
+        <baseCost>1500</baseCost>
+        <techLevel>Medieval</techLevel>    
+        <prerequisites>
+            <li>Pneumatics</li>
+            <li>ClockworkLimbs</li>
+        </prerequisites>
+        <tab>SteamworldTab</tab>
+        <researchViewX>6.00</researchViewX>
+        <researchViewY>1.25</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->pneumatic external replacements</li>
+
+                <li>subject_story->made machines using pneumatic cylinders</li>
+                <li>subject_story->new someone who lost their arm and pitied them</li>
+                <li>subject_story->noted how pneumatic cylinders stretch and compress like muscles</li>
+
+                <li>subject_gerund->pneumatic external body part replacement</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef>
+        <defName>PneumaticIntReplacements</defName>
+        <label>pneumatic internal Replacements</label>
+        <description>Make replacement internal parts using pneumatics.</description>
+        <baseCost>1500</baseCost>
+        <techLevel>Medieval</techLevel>    
+        <prerequisites>
+            <li>Pneumatics</li>
+            <li>ClockworkOrgans</li>
+        </prerequisites>
+        <tab>SteamworldTab</tab>
+        <researchViewX>6.00</researchViewX>
+        <researchViewY>0.5</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->pneumatic internal replacements</li>
+
+                <li>subject_story->felt current artificial organs were inadequate</li>
+                <li>subject_story->studied cadavers as a local physician's assistant</li>
+                <li>subject_story->lost someone close who could have been saved with a replacement organ</li>
+
+                <li>subject_gerund->pneumatic internal body part replacement</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
 
 </Defs>

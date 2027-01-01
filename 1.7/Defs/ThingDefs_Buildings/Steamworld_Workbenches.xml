@@ -207,7 +207,7 @@
         <surfaceType>Item</surfaceType>
         <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
         <recipes>
-            <li>ButcherCorpseMechanoid</li> <!-- add all recipes once added -->
+            <li>ButcherCorpseMechanoid</li> <!-- Manually added recipes -->
             <li>Make_Gear</li>
             <li>Make_Spring</li>
             <li>Make_PneumaticCylinder</li>

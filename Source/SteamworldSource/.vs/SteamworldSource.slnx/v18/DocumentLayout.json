@@ -5,10 +5,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{C23D5F38-F989-4DE6-99AA-01F1659EFB45}|SteamworldSource.csproj|D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\SteamworldOverhaul\\Source\\SteamworldSource\\hediffgiver_aeraticdecay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C23D5F38-F989-4DE6-99AA-01F1659EFB45}|SteamworldSource.csproj|solutionrelative:hediffgiver_aeraticdecay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C23D5F38-F989-4DE6-99AA-01F1659EFB45}|SteamworldSource.csproj|D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\SteamworldOverhaul\\Source\\SteamworldSource\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C23D5F38-F989-4DE6-99AA-01F1659EFB45}|SteamworldSource.csproj|solutionrelative:properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,21 +14,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 251,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 5,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AssemblyInfo.cs",
-              "DocumentMoniker": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\SteamworldOverhaul\\Source\\SteamworldSource\\Properties\\AssemblyInfo.cs",
-              "RelativeDocumentMoniker": "Properties\\AssemblyInfo.cs",
-              "ToolTip": "D:\\SteamLibrary\\steamapps\\common\\RimWorld\\Mods\\SteamworldOverhaul\\Source\\SteamworldSource\\Properties\\AssemblyInfo.cs",
-              "RelativeToolTip": "Properties\\AssemblyInfo.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T21:59:53.15Z",
-              "IsPinned": true
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
@@ -64,7 +47,8 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-11T21:54:07.385Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         },

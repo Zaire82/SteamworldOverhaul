@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <!-- Pneumatic Part bases (Medieval tech) -->
+
+    <HediffDef Name="PneumaticBodyPartBase" ParentName="AddedBodyPartBase" Abstract="True">
+        <defaultLabelColor>(250,215,120)</defaultLabelColor>
+    </HediffDef>
+
+    <HediffDef Name="PneumaticOrganBase" ParentName="PneumaticBodyPartBase" Abstract="True">
+      <stages>
+        <li>
+          <hediffGivers>
+            <li Class="SWO_Steamworld.HediffGiver_AeraticDecay">
+              <hediff>AeraticDecay</hediff>
+              <cure>AeratusTonicHediff</cure>
+              <hediffType>steamwork</hediffType>
+              <severityPerDay>0.2</severityPerDay>
+              <allowOnLodgers>false</allowOnLodgers>
+              <allowOnQuestRewardPawns>false</allowOnQuestRewardPawns>
+              <allowOnQuestReservedPawns>false</allowOnQuestReservedPawns>
+              <allowOnBeggars>false</allowOnBeggars>
+            </li>
+          </hediffGivers>
+        </li>
+      </stages>
+    </HediffDef>
+
+    <ThingDef Name="BodyPartPneumaticBase" ParentName="BodyPartBase" Abstract="True">
+        <techLevel>Medieval</techLevel>
+        <thingCategories>
+            <li>BodyPartsProsthetic</li>
+        </thingCategories>
+        <graphicData>
+            <texPath>Things/Item/Manufactured/LeatherChest</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1</drawSize>
+            <color>(255,255,255)</color>
+        </graphicData>
+        <statBases>
+            <WorkToMake>20000</WorkToMake>
+        </statBases>
+        <recipeMaker>
+            <displayPriority>600</displayPriority>
+        </recipeMaker>
+    </ThingDef>
+
+    <ThingDef Name="BodyPartPneumaticLimbMakeableBase" ParentName="BodyPartPneumaticBase" Abstract="True">
+        <recipeMaker>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <workSkill>Crafting</workSkill>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <recipeUsers>
+            <li>SteamMachiningTable</li>
+        </recipeUsers>
+            <skillRequirements>
+                <Crafting>7</Crafting>
+            </skillRequirements>
+            <unfinishedThingDef>UnfinishedHealthItemProsthetic</unfinishedThingDef>
+            <researchPrerequisite>PneumaticExReplacements</researchPrerequisite>
+        </recipeMaker>
+    </ThingDef>
+
+    <ThingDef Name="BodyPartPneumaticOrganMakeableBase" ParentName="BodyPartPneumaticBase" Abstract="True">
+        <recipeMaker>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <workSkill>Crafting</workSkill>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <recipeUsers>
+            <li>SteamMachiningTable</li>
+        </recipeUsers>
+            <skillRequirements>
+                <Crafting>6</Crafting>
+            </skillRequirements>
+            <unfinishedThingDef>UnfinishedHealthItemProsthetic</unfinishedThingDef>
+            <researchPrerequisite>PneumaticIntReplacements</researchPrerequisite>
+        </recipeMaker>
+    </ThingDef>
+
+    <RecipeDef Name="SurgeryInstallBodyPartPneumaticBase" ParentName="SurgeryInstallBodyPartArtificialBase" Abstract="True">
+        <skillRequirements>
+            <Medicine>6</Medicine>
+        </skillRequirements>
+    </RecipeDef>
+
+  <!-- Pneumatic Arm -->
+
+  <HediffDef ParentName="PneumaticBodyPartBase">
+    <defName>SWO_PneumaticArm</defName>
+    <label>pneumatic arm</label>
+    <labelNoun>a pneumatic arm</labelNoun>
+    <description>An installed pneumatic arm. While it lacks a neural interface, its complex arrangement of pneumatic mechanisms allows it to mimic natural movement quite convincingly. It is nearly equal to a real arm.</description>
+    <descriptionHyperlinks><ThingDef>SWO_PneumaticArm</ThingDef></descriptionHyperlinks>
+    <comps>
+      <li Class="HediffCompProperties_VerbGiver">
+        <tools>
+          <li>
+            <label>fist</label>
+            <capacities>
+              <li>Blunt</li>
+            </capacities>
+            <power>11.2</power> <!-- Same DPS as natural fist, but hits harder, slower -->
+            <cooldownTime>2.6</cooldownTime>
+          </li>
+        </tools>
+      </li>
+    </comps>
+    <spawnThingOnRemoved>SWO_PneumaticArm</spawnThingOnRemoved>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>0.9</partEfficiency>
+    </addedPartProps>
+  </HediffDef>
+
+  <ThingDef ParentName="BodyPartPneumaticLimbMakeableBase">
+    <defName>SWO_PneumaticArm</defName>
+    <label>pneumatic arm</label>
+    <description>A pneumatic arm prosthesis. While it lacks a neural interface, its complex arrangement of pneumatic mechanisms allows it to mimic natural movement quite convincingly. It is nearly equal to a real arm.</description>
+    <descriptionHyperlinks><RecipeDef>Install_SWO_PneumaticArm</RecipeDef></descriptionHyperlinks>
+    <costList>
+      <SWO_Gear>8</SWO_Gear>
+      <SWO_PneumaticCylinder>4</SWO_PneumaticCylinder>
+      <SWO_Bronze>40</SWO_Bronze>
+    </costList>
+    <statBases>
+      <Mass>6.5</Mass>
+    </statBases>
+    <techHediffsTags>
+      <li>Simple</li>
+    </techHediffsTags>
+  </ThingDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartPneumaticBase">
+    <defName>Install_SWO_PneumaticArm</defName>
+    <label>install pneumatic arm</label>
+    <description>Install a pneumatic arm.</description>
+    <descriptionHyperlinks>
+      <ThingDef>SWO_PneumaticArm</ThingDef>
+      <HediffDef>SWO_PneumaticArm</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Installing pneumatic arm.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SWO_PneumaticArm</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>SWO_PneumaticArm</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Shoulder</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>SWO_PneumaticArm</addsHediff>
+  </RecipeDef>
+
+  <!-- Pneumatic Leg -->
+
+  <HediffDef ParentName="PneumaticBodyPartBase">
+    <defName>SWO_PneumaticLeg</defName>
+    <label>pneumatic leg</label>
+    <labelNoun>a pneumatic leg</labelNoun>
+    <description>An installed pneumatic leg. While it lacks a neural interface, its complex arrangement of pneumatic mechanisms allows it to mimic natural movement quite convincingly. It is equal to a real leg and can carry more weight than a real one.</description>
+    <descriptionHyperlinks><ThingDef>SWO_PneumaticLeg</ThingDef></descriptionHyperlinks>
+    <spawnThingOnRemoved>SWO_PneumaticLeg</spawnThingOnRemoved>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1</partEfficiency>
+      <betterThanNatural>true</betterThanNatural>
+    </addedPartProps>
+    <stages>
+      <li>
+        <statFactors>
+          <CarryingCapacity>1.10</CarryingCapacity>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <ThingDef ParentName="BodyPartPneumaticLimbMakeableBase">
+    <defName>SWO_PneumaticLeg</defName>
+    <label>pneumatic leg</label>
+    <description>A pneumatic leg prosthesis. While it lacks a neural interface, its complex arrangement of pneumatic mechanisms allows it to mimic natural movement quite convincingly. It is equal to a real leg and can carry more weight than a real one.</description>
+    <descriptionHyperlinks><RecipeDef>Install_SWO_PneumaticLeg</RecipeDef></descriptionHyperlinks>
+    <costList>
+      <SWO_Spring>4</SWO_Spring>
+      <SWO_PneumaticCylinder>6</SWO_PneumaticCylinder>
+      <SWO_Bronze>60</SWO_Bronze>
+    </costList>
+    <statBases>
+      <Mass>6.5</Mass>
+    </statBases>
+    <techHediffsTags>
+      <li>Simple</li>
+    </techHediffsTags>
+  </ThingDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartPneumaticBase">
+    <defName>Install_SWO_PneumaticLeg</defName>
+    <label>install pneumatic leg</label>
+    <description>Install a pneumatic leg.</description>
+    <descriptionHyperlinks>
+      <ThingDef>SWO_PneumaticLeg</ThingDef>
+      <HediffDef>SWO_PneumaticLeg</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Installing pneumatic leg.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SWO_PneumaticLeg</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>SWO_PneumaticLeg</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Leg</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>SWO_PneumaticLeg</addsHediff>
+  </RecipeDef>
+
+  <!-- Pneumatic Hand -->
+
+  <HediffDef ParentName="PneumaticBodyPartBase">
+    <defName>SWO_PneumaticHand</defName>
+    <label>pneumatic hand</label>
+    <labelNoun>a pneumatic hand</labelNoun>
+    <description>An installed pneumatic hand. While it lacks a neural interface, its complex arrangement of pneumatic mechanisms allows it to mimic natural movement quite convincingly. It is nearly equal to a real hand.</description>
+    <descriptionHyperlinks><ThingDef>SWO_PneumaticHand</ThingDef></descriptionHyperlinks>
+    <spawnThingOnRemoved>SWO_PneumaticHand</spawnThingOnRemoved>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>0.9</partEfficiency>
+    </addedPartProps>
+  </HediffDef>
+
+  <ThingDef ParentName="BodyPartPneumaticLimbMakeableBase">
+    <defName>SWO_PneumaticHand</defName>
+    <label>pneumatic hand</label>
+    <description>A pneumatic hand prosthesis. While it lacks a neural interface, its complex arrangement of pneumatic mechanisms allows it to mimic natural movement quite convincingly. It is nearly equal to a real hand.</description>
+    <descriptionHyperlinks><RecipeDef>Install_SWO_PneumaticHand</RecipeDef></descriptionHyperlinks>
+    <costList>
+      <SWO_Gear>4</SWO_Gear>
+      <SWO_PneumaticCylinder>2</SWO_PneumaticCylinder>
+      <SWO_Bronze>15</SWO_Bronze>
+    </costList>
+    <statBases>
+      <Mass>3</Mass>
+    </statBases>
+    <techHediffsTags>
+      <li>Simple</li>
+    </techHediffsTags>
+  </ThingDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartPneumaticBase">
+    <defName>Install_SWO_PneumaticHand</defName>
+    <label>install pneumatic hand</label>
+    <description>Install a pneumatic hand.</description>
+    <descriptionHyperlinks>
+      <ThingDef>SWO_PneumaticHand</ThingDef>
+      <HediffDef>SWO_PneumaticHand</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Installing pneumatic hand.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SWO_PneumaticHand</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>SWO_PneumaticHand</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Hand</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>SWO_PneumaticHand</addsHediff>
+  </RecipeDef>
+
+    <!-- Pneumatic Foot -->
+
+  <HediffDef ParentName="PneumaticBodyPartBase">
+    <defName>SWO_PneumaticFoot</defName>
+    <label>pneumatic foot</label>
+    <labelNoun>a pneumatic foot</labelNoun>
+    <description>An installed pneumatic foot. While it lacks a neural interface, its complex arrangement of pneumatic mechanisms allows it to mimic natural movement quite convincingly. It is equal to a real foot.</description>
+    <descriptionHyperlinks><ThingDef>SWO_PneumaticFoot</ThingDef></descriptionHyperlinks>
+    <spawnThingOnRemoved>SWO_PneumaticFoot</spawnThingOnRemoved>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>1</partEfficiency>
+    </addedPartProps>
+  </HediffDef>
+
+  <ThingDef ParentName="BodyPartPneumaticLimbMakeableBase">
+    <defName>SWO_PneumaticFoot</defName>
+    <label>pneumatic foot</label>
+    <description>A pneumatic foot prosthesis. While it lacks a neural interface, its complex arrangement of pneumatic mechanisms allows it to mimic natural movement quite convincingly. It is equal to a real foot.</description>
+    <descriptionHyperlinks><RecipeDef>Install_SWO_PneumaticFoot</RecipeDef></descriptionHyperlinks>
+    <costList>
+      <SWO_Spring>2</SWO_Spring>
+      <SWO_PneumaticCylinder>3</SWO_PneumaticCylinder>
+      <SWO_Bronze>15</SWO_Bronze>
+    </costList>
+    <statBases>
+      <Mass>3</Mass>
+    </statBases>
+    <techHediffsTags>
+      <li>Simple</li>
+    </techHediffsTags>
+  </ThingDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartPneumaticBase">
+    <defName>Install_SWO_PneumaticFoot</defName>
+    <label>install pneumatic foot</label>
+    <description>Install a pneumatic foot.</description>
+    <descriptionHyperlinks>
+      <ThingDef>SWO_PneumaticFoot</ThingDef>
+      <HediffDef>SWO_PneumaticFoot</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Installing pneumatic foot.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SWO_PneumaticFoot</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>SWO_PneumaticFoot</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Foot</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>SWO_PneumaticFoot</addsHediff>
+  </RecipeDef>
+
+  <!-- Pneumatic spine -->
+
+  <HediffDef ParentName="PneumaticOrganBase">
+    <defName>PneumaticSpine</defName>
+    <label>pneumatic spine</label>
+    <labelNoun>a pneumatic spine</labelNoun>
+    <description>An installed pneumatic spine. A sterile solution protects artificial nerves which have been woven down a protective tubing along a chain of pneumatic powered joints, roughly immitating the mobility of a real spine. It is not good enough to call a replacement, but it will allow someone with a damaged spine to walk again. \nIt causes the body's immune system to react negatively, eventually becoming fatal if left untreated.</description>
+    <descriptionHyperlinks><ThingDef>PneumaticSpine</ThingDef></descriptionHyperlinks>
+    <spawnThingOnRemoved>PneumaticSpine</spawnThingOnRemoved>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>0.6</partEfficiency>
+    </addedPartProps>
+  </HediffDef>
+
+  <ThingDef ParentName="BodyPartPneumaticOrganMakeableBase">
+    <defName>PneumaticSpine</defName>
+    <label>pneumatic spine</label>
+    <description>A pneumatic spine. A sterile solution protects artificial nerves which have been woven down a protective tubing along a chain of pneumatic powered joints, roughly immitating the mobility of a real spine. It is not good enough to call a replacement, but it will allow someone with a damaged spine to walk again. \nIt causes the body's immune system to react negatively, eventually becoming fatal if left untreated.</description>
+    <descriptionHyperlinks><RecipeDef>InstallPneumaticSpine</RecipeDef></descriptionHyperlinks>
+    <costList>
+      <SWO_PneumaticCylinder>12</SWO_PneumaticCylinder>
+      <SWO_Copper>5</SWO_Copper>
+      <SWO_Brass>20</SWO_Brass>
+    </costList>
+    <statBases>
+      <Mass>8</Mass>
+    </statBases>
+  </ThingDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartPneumaticBase">
+    <defName>InstallPneumaticSpine</defName>
+    <label>install pneumatic spine</label>
+    <description>Install a pneumatic spine.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PneumaticSpine</ThingDef>
+      <HediffDef>PneumaticSpine</HediffDef>
+    </descriptionHyperlinks>
+    <jobString>Installing pneumatic spine.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PneumaticSpine</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>PneumaticSpine</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Spine</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>PneumaticSpine</addsHediff>
+  </RecipeDef>
+
+  <!-- Pneumatic Jaw -->
+
+  <HediffDef ParentName="PneumaticBodyPartBase">
+    <defName>PneumaticJaw</defName>
+    <label>pneumatic jaw</label>
+    <labelNoun>a pneumatic jaw</labelNoun>
+    <description>An installed pneumatic jaw. Using pneumatics to open and close the jaw, and brass dentures in place of teeth, it allows eating well enough to maintain dignity.</description>
+    <descriptionHyperlinks>
+      <ThingDef>PneumaticJaw</ThingDef>
+    </descriptionHyperlinks>
+    <spawnThingOnRemoved>PneumaticJaw</spawnThingOnRemoved>
+    <addedPartProps>
+      <solid>true</solid>
+      <partEfficiency>0.75</partEfficiency>
+    </addedPartProps>
+  </HediffDef>
+
+  <ThingDef ParentName="BodyPartPneumaticLimbMakeableBase">
+    <defName>PneumaticJaw</defName>
+    <label>pneumatic jaw</label>
+    <description>A pneumatic jaw replacement. Using pneumatics to open and close the jaw, and brass dentures in place of teeth, it allows eating well enough to maintain dignity.</description>
+    <descriptionHyperlinks>
+      <RecipeDef>InstallPneumaticJaw</RecipeDef>
+    </descriptionHyperlinks>
+    <costList>
+      <SWO_Gear>4</SWO_Gear>
+      <SWO_PneumaticCylinder>2</SWO_PneumaticCylinder>
+      <SWO_Brass>20</SWO_Brass>
+    </costList>
+    <statBases>
+      <Mass>1.5</Mass>
+    </statBases>
+  </ThingDef>
+
+  <RecipeDef ParentName="SurgeryInstallBodyPartPneumaticBase">
+    <defName>InstallPneumaticJaw</defName>
+    <label>Install pneumatic jaw</label>
+    <description>Install pneumatic jaw.</description>
+    <jobString>Installing pneumatic jaw.</jobString>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PneumaticJaw</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>PneumaticJaw</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Jaw</li>
+    </appliedOnFixedBodyParts>
+    <addsHediff>PneumaticJaw</addsHediff>
+  </RecipeDef>
+
+</Defs>
